@@ -45,3 +45,4 @@ This project curates **legal, verified, regionally tailored** offline survival, 
 
 ### Takedown / Correction Requests
 Copyright holders, agencies, or contributors requesting removal of an external link or correction of an error can open a **GitHub Issue**, and it will be addressed promptly.
+
