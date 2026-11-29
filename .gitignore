@@ -1,0 +1,32 @@
+# Offline archives, maps & AI weights (do not commit large binaries)
+*.zim
+*.zim.torrent
+*.gguf
+*.bin
+*.safetensors
+*.osm.pbf
+*.mbtiles
+*.obf
+*.warc
+*.warc.gz
+*.wacz
+*.pdf
+*.epub
+*.mp4
+*.webm
+*.mp3
+
+# Local Ollama / ArchiveBox / IIAB data folders
+ollama/
+models/
+archivebox/
+output/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+.env
